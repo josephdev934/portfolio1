@@ -1,15 +1,9 @@
 # Joseph Akujieze: Portfolio
 
-Built with Next.js (App Router).
+Static site: `index.html` plus `images/` and `icons/`. No build step.
 
-```
-npm install
-npm run dev
-```
+- Run: open `index.html` in a browser, or serve the folder (for example `python -m http.server`).
+- Deploy: upload this folder to Netlify (no build command, publish directory is the repo root).
+- Blog: the `#blog` view inside `index.html`.
 
-Open http://localhost:3000.
-
-- `app/page.tsx`: home page
-- `app/blog/page.tsx`: blog post
-- `components/`: shared pieces
-- `data/`: projects, skills and services (edit content here)
+Icons from [Simple Icons](https://simpleicons.org). Hanzo icon from [hanzo.ai](https://hanzo.ai).
